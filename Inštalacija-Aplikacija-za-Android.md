@@ -1,1 +1,0 @@
-![Inštalacija Aplikacije - Credit: Dijaška skupnost gimnazije Vič](https://instagram.flju1-1.fna.fbcdn.net/v/t51.2885-15/e35/s1080x1080/242184712_543970180156698_7180120124608867139_n.jpg?_nc_ht=instagram.flju1-1.fna.fbcdn.net&_nc_cat=106&_nc_ohc=aBx3d0Re2XUAX9unsOQ&edm=AABBvjUBAAAA&ccb=7-4&oh=f0b206102e3f0e461190653b78334b9c&oe=614BEFE1&_nc_sid=83d603)
