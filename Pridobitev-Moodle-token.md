@@ -9,7 +9,7 @@ Poleg tega omogoča tudi, da si lahko datoteke iz spletne učilnice ogledamo ne 
 Uporaba žetona v aplikaciji GimVičUrnik je varna, ker žetona nikoli ne pošilja na strežnik - ker je koda odprtokodna to lahko preverite tudi sami.
 
 ## Pridobitev žetona
-<br>
+
 Žeton pridobite tako, da uporabite naslednji url:  
 `https://ucilnica.gimvic.org/login/token.php?username=USERNAME&password=PASSWORD&service=moodle_mobile_app`
 
