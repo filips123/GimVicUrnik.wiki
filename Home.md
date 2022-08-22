@@ -11,4 +11,4 @@ Spletna aplikacija GimVič prikazuje urnik, nadomeščanja, jedilnik ter razpore
 
 ## Uporaba
 
-- [[Pridobitev Moodle-token]]
+- [[Pridobitev Moodle žetona]]
