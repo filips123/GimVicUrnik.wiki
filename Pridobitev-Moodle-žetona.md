@@ -13,6 +13,8 @@ Uporaba žetona v aplikaciji GimVičUrnik je varna, ker žetona nikoli ne pošil
 Žeton pridobite tako, da uporabite naslednji url:  
 `https://ucilnica.gimvic.org/login/token.php?username=USERNAME&password=PASSWORD&service=moodle_mobile_app`
 
+V kolikor geslo ali username vsebujeta ne ASCII znake (torej ćčžš itd.) potem jih je treba najprej [URL encodad](https://www.urlencoder.org/). 
+
 Polji `USERNAME` in `PASSWORD` zamenjajte z svojim uporabniškim imenom in geslom, tako da dobite url podoben naslednjemu:  
 `https://ucilnica.gimvic.org/login/token.php?username=janeznovak&password=test123&service=moodle_mobile_app`  
 
