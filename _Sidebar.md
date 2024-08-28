@@ -10,4 +10,5 @@
 ---
 
 [[Pridobitev Moodle žetona]]
-<br>
+
+---
