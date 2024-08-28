@@ -1,10 +1,9 @@
-- [[Domov|Home]]
-
 ---
-
+- [[Domov|Home]]
+---
 - [[Namestitev aplikacije na Android]]
 - [[Namestitev aplikacije na iOS]]
+---
+- [[Pridobitev Moodle žetona]]
 
 ---
-
-- [[Pridobitev Moodle žetona]]
