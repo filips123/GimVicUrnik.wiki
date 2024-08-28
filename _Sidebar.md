@@ -1,5 +1,4 @@
----
-
+<br>
 [[Domov|Home]]
 
 ---
@@ -11,5 +10,4 @@
 ---
 
 [[Pridobitev Moodle žetona]]
-
----
+<br>
