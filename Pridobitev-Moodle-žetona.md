@@ -1,28 +1,41 @@
 # Moodle žeton
 
-Moodle žeton je način, kako lahko mobilna aplikacija moodle dostopa do spleten učilnice. Prek nje se pogovarja s spletno učilnico preko [API](https://en.wikipedia.org/wiki/API)ja.
+Nastavljanje Moodle žetona omogoča ogled dokumentov iz spletne učilnice brez dodatne prijave. Nastavljanje žetona ni obvezno, vendar se boste sicer pred ogledom dokumentov morda morali prijaviti.
 
-Poleg tega omogoča tudi, da si lahko datoteke iz spletne učilnice ogledamo ne da bi se rabili prijaviti v njo preko uporabniškega imena in gesla. 
-
-**POZOR: Moodle žeton je nadomestilo gesla in uporabniškega imena, zato ga skrbno pazite. Pri uporabi spletne strani ostane žeton v zgodovini iskanja - zato ga uporabljajte le na napravah, ki so zaklenjene in pod vašim nadzorom (telefon, moj osebni računalnik itd.)**
-
-Uporaba žetona v aplikaciji GimVičUrnik je varna, ker žetona nikoli ne pošilja na strežnik - ker je koda odprtokodna to lahko preverite tudi sami.
+> [!Caution]
+> Žetona ne zaupajte nikomur, saj omogoča prijavo v spletno učilnico z vašim računom. Žeton se shrani v shrambo spletne aplikacije in se ne pošilja strežnikom, razen spletni učilnici. Viden bo v vaši zgodovini brskalnika, zato jo primerno zavarujte oziroma skrite. 
 
 ## Pridobitev žetona
 
-Žeton pridobite tako, da uporabite naslednji url:  
-`https://ucilnica.gimvic.org/login/token.php?username=USERNAME&password=PASSWORD&service=moodle_mobile_app`
-
-V kolikor geslo ali username vsebujeta ne [URL-safe](https://en.wikipedia.org/wiki/Percent-encoding) znake (torej ćčžš itd.) potem jih je treba najprej [URL encodad](https://www.urlencoder.org/). 
-
-Polji `USERNAME` in `PASSWORD` zamenjajte z svojim uporabniškim imenom in geslom, tako da dobite url podoben naslednjemu:  
-`https://ucilnica.gimvic.org/login/token.php?username=janeznovak&password=test123&service=moodle_mobile_app`  
-
-Ko boste ta link prekopirali v naslovno vrstico brskalnika, bo ta vrnil nekaj podobnega temu:
-<img width="618" alt="Untitled" src="https://user-images.githubusercontent.com/50552689/185997443-0a813830-a515-4c8a-b40a-be654e322a19.png">
+1.&nbsp;Kopirajte sledeči URL:
+```
+https://ucilnica.gimvic.org/login/token.php?username=USERNAME&password=PASSWORD&service=moodle_mobile_app
+```
 <br>
+
+2.&nbsp;Polji `USERNAME` in `PASSWORD` zamenjajte s svojim uporabniškim imenom in geslom, ki ga uporabljate za prijavo v spletno učilnico:
+
+```diff
+- https://ucilnica.gimvic.org/login/token.php?username=USERNAME&password=PASSWORD&service=moodle_mobile_app
++ https://ucilnica.gimvic.org/login/token.php?username=janeznovak&password=geslo123&service=moodle_mobile_app
+```
+
+V kolikor uporabniško ime ali geslo vsebuje šumnike (ali katerekoli [druge znake](https://en.wikipedia.org/wiki/Percent-encoding), ki jih ni mogoče uporabljati v spletnem naslovu) jih je potrebno [URL enkodirati](https://www.urlencoder.org/) (na podani spletni strani prilepite vaš URL s spremenjenima poljema `USERNAME` in `PASSWORD`)
+
 <br>
-Prekopirajte text pod token (NE privattoken) in ga brez narekovajev prekopirajte v naslednje okence v aplikaciji.  
-![unknown](https://user-images.githubusercontent.com/50552689/185997152-e84c2353-c2c7-40a7-bcc6-aabfda35c9a1.png)
+
+3.&nbsp;Prilepite URL v naslovno vrstico brskalnika:
+
+![moodle-url-example](https://github.com/user-attachments/assets/f68b17fe-4bb8-4451-bec7-4b64dd721ae8)
+
 <br>
-Kliknite `V REDU` in žeton bo shranjen.  
+
+4.&nbsp;Kopirajte tekst pod poljem **token**:
+
+![image](https://github.com/user-attachments/assets/1e865fb0-b0bd-4d6f-a862-71e65a2b1cae)
+
+5.&nbsp;Prilepite **token** v vnosno polje:
+
+![image](https://github.com/user-attachments/assets/d1715247-0529-40f2-9c41-319d400b1457)
+
+6.&nbsp;Kliknite `V REDU` in vaš žeton bo shranjen. 
