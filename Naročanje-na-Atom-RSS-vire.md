@@ -22,4 +22,4 @@ Vsi viri so dostopni na [strani za naročanje](https://urnik.gimvic.org/subscrib
 
 2. **Naročite se na vir:** Če uporabljate nekatere razširitve za brskalnike, se vam bo bralnik odprl samodejno, ko boste odprli URL vira oziroma ustrezno stran. V nasprotnem primeru kopirajte izbrani URL vira in ga prilepite v vaš bralnik virov.
 
-3. **Oglejte si dokumente:** Vaš bralnik virov vam bo samodejno prikazoval in posodabljal seznam dokumentov, dostopnih v viru. Nekateri bralniki omogočajo tudi obveščanje ob spremembah ter novih dokumentih, ter ogled nekaterih dokumentov neposredno v brskalniku.
+3. **Oglejte si dokumente:** Vaš bralnik virov vam bo samodejno prikazoval in posodabljal seznam dokumentov, dostopnih v viru. Nekateri bralniki omogočajo tudi obveščanje ob spremembah ter novih dokumentih, ter ogled dokumentov neposredno v bralniku.
