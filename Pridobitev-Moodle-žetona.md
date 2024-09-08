@@ -1,5 +1,3 @@
-# Moodle žeton
-
 Nastavljanje Moodle žetona omogoča ogled dokumentov iz spletne učilnice brez dodatne prijave.
 Nastavljanje žetona ni obvezno, vendar se boste sicer pred ogledom dokumentov morda morali prijaviti.
 
