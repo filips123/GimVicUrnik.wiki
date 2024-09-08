@@ -15,3 +15,12 @@
 4. Pritisnite "Dodaj", da potrdite namestitev
 
 ![Namestitev Firefox](images/firefox.png)
+
+## Instagram
+
+Če ste spletno aplikacijo odprli v brskalniku aplikacije Instagram, jo najprej odprite v glavnem brskalniku in sledite ustreznim navodilom.
+
+## Drugo
+
+Večina drugih brskalnikov za Android prav tako podpira spletne aplikacije.
+Za njihovo uporabo si poglejte ustrezna navodila.

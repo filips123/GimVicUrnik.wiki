@@ -10,6 +10,8 @@ Spletna aplikacija **[Urnik Gimnazije Vič](https://urnik.gimvic.org/)** prikazu
 - [[Namestitev aplikacije na Android]]
 - [[Namestitev aplikacije na iOS]]
 
-## Moodle žeton
+## Uporaba
 
 - [[Pridobitev Moodle žetona]]
+- [[Naročanje na Atom/RSS vire]]
+- [[Naročanje na koledarje]]
