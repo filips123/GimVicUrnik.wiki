@@ -32,11 +32,27 @@ V tem primeru se lahko na koledar še vedno naročite s kopiranjem URLja in roč
 
 ### Naročanje v Google Koledarju
 
-TODO
+> [!Note]
+> Če se na koledar naročite v Google Koledarju, bo dostopen na vseh napravah z vašim Google računom.
+> Ta postopek uporabite tudi, če želite do koledarja dostopati tudi na vaši Android napravi.
+
+1. Odprite [Google Koledar](https://calendar.google.com/).
+2. V levem meniju poleg "Drugi koledarji" kliknite znak "+".
+3. Izberite možnost "Iz URL-ja".
+4. Prilepite kopiran URL v polje.
+5. Kliknite "Dodaj koledar".
 
 ### Naročanje v Microsoft Koledarju (Web Outlook)
 
-TODO
+> [!Note]
+> Če se na koledar naročite v Microsoft Koledarju, bo dostopen na vseh napravah z vašim Microsoft računom.
+> Ta postopek uporabite tudi, če želite do koledarja dostopati tudi prek aplikacije v sistemu Windows.
+
+1. Odprite [Outlook Koledar](https://outlook.live.com/calendar/).
+2. V levem menuju kliknite "Dodajte koledar".
+3. Izberite možnost "Naroči v spletu".
+4. Prilepite kopiran URL v polje.
+5. Kliknite "Uvozi".
 
 ### Naročanje v drugih aplikacijah
 
