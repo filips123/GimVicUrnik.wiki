@@ -14,6 +14,9 @@ Vsi koledarji so dostopni na [strani za naročanje](https://urnik.gimvic.org/sub
 > Če boste koledar prenesli ter uvozili kot datoteko, se dogodki ne bodo samodejno posodabljali!
 > Namesto tega se naročite na koledar prek URLja, bodisi s klikom na `webcal` povezavo (če jo vaš sistem podpira) ali s kopiranjem URLja in ročnim vnosom v vaš koledar.
 
+> [!Warning]
+> Tudi pri naročanju na koledar lahko pride do zamika, preden se bodo pokazale spremembe.
+
 ### Naročanje s pomočjo `webcal` povezave
 
 Aplikacije za koledarje na nekaterih operacijskih sistemih omogočajo enostavno naročanje s pomočjo `webcal` povezave.
@@ -32,7 +35,7 @@ V tem primeru se lahko na koledar še vedno naročite s kopiranjem URLja in roč
 
 ### Naročanje v Google Koledarju
 
-> [!Note]
+> [!Tip]
 > Če se na koledar naročite v Google Koledarju, bo dostopen na vseh napravah z vašim Google računom.
 > Ta postopek uporabite tudi, če želite do koledarja dostopati tudi na vaši Android napravi.
 
@@ -44,7 +47,7 @@ V tem primeru se lahko na koledar še vedno naročite s kopiranjem URLja in roč
 
 ### Naročanje v Microsoft Koledarju (Web Outlook)
 
-> [!Note]
+> [!Tip]
 > Če se na koledar naročite v Microsoft Koledarju, bo dostopen na vseh napravah z vašim Microsoft računom.
 > Ta postopek uporabite tudi, če želite do koledarja dostopati tudi prek aplikacije v sistemu Windows.
 
