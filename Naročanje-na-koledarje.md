@@ -25,7 +25,21 @@ Naročanje s pomočjo `webcal` povezave bi moralo delovati vsaj na naslednjih si
 * Apple Koledar na macOSu
 
 Če vaš sistem podpira `webcal` povezave, se lahko na koledar naročite neposredno s kliknom na gumb **Odpri** pri izbranem koledarju na strani za naročanje.
-Morda boste morali dovoliti odpiranje povezave v aplikaciji ter potrditi dodajanje koledarja v naši aplikaciji.
+Morda boste morali dovoliti odpiranje povezave v aplikaciji ter v vaši aplikaciji potrditi dodajanje koledarja.
 
 Če se po kliku na povezavo nič ne zgodi, vaš sistem morda ne podpira `webcal` povezav.
 V tem primeru se lahko na koledar še vedno naročite s kopiranjem URLja in ročnim vnosom v aplikacijo.
+
+### Naročanje v Google Koledarju
+
+TODO
+
+### Naročanje v Microsoft Koledarju (Web Outlook)
+
+TODO
+
+### Naročanje v drugih aplikacijah
+
+Večina drugih aplikacij in storitev za koledarja prav tako podpira naročanje na iCalendar koledarje.
+Za njihovo uporabo si poglejte ustrezna navodila.
+Poskrbite, da se na koledar naročite prek URLja, sicer se ne bo posodabljal.
