@@ -10,7 +10,7 @@ Na tej strani je prikazan urnik s pogledom, ki sta si ga izbrali ob prvem dostop
 
 > [!Tip]
 > Vsaka ura omogoča ogled podrobnosti, ki so prikazane ob pritisku na uro.
-> V primeru, če poteka pouk po urniku, je v okno zapisan datum in čas poteka ure.
+> V primeru, če poteka pouk po urniku, je v oknu zapisan datum in čas poteka ure.
 > Če ura vsebuje nadomeščanja, so ta prikazana bolj podrobno.
 
 ![Okno za ogled podrobnosti](https://github.com/user-attachments/assets/c4a22e60-67e7-4a77-8653-f0aa01e44250)
@@ -69,7 +69,7 @@ Obstajajo 3 pogledi znotraj katerega je možna izbira **večih** razredov/profes
 <br>
 
 > [!Note]
-> V pogledu učilnice je možna izbira "proste učilnice", kjer so prikazana le nazivi prostih učilnic (z razliko od ostalih učilnic, kjer je prisoten še razred in profesor)
+> V pogledu učilnice je možna izbira "proste učilnice", kjer so prikazani le nazivi prostih učilnic (z razliko od ostalih učilnic, kjer je prisoten še razred in profesor).
 
 ![Izbira razreda](https://github.com/user-attachments/assets/f23be277-4745-409a-b5af-d75e4f942b40)
 ![Izbira profesorja](https://github.com/user-attachments/assets/d23eae97-af88-4b44-b94b-698ccecf2fe2)
@@ -81,17 +81,16 @@ Izbiro pogleda je mogoče izvršiti na dva načina: `Poglej` in `Shrani`.
 
 ![Izvršitev pogleda](https://github.com/user-attachments/assets/6ff7773e-75d7-452a-851d-68f8761dc42f)
 
-`Shrani` si v nastavitvah zapomni izbran razred/profesor/učilnica.
-
+`Shrani` si v nastavitvah zapomni izbran razred/profesor/učilnica. \
 `Poglej` si začasno zapomni izbiro in vas samodejno preusmeri na izbran razred/profesor/učilnica.
 
 > [!Important]
-> Ta pogled se bo ponastavil, ko ponovno pritisnete na povezavo do urnika ali ko vstopite nazaj v aplikacijo, potem ko jo zaprete.
+> Način `Poglej` se bo ponastavil, ko ponovno pritisnete na povezavo do urnika ali ko vstopite nazaj v aplikacijo, potem ko jo zaprete.
 
 <br>
 
 #### Prikaz nadomeščanj
-Ta nastavitev omogoče prikaz nadomeščanj (drugače obarvane ure).
+Ta nastavitev omogoča prikaz nadomeščanj (drugače obarvane ure).
 
 ![Prikaz nadomeščanj](https://github.com/user-attachments/assets/3e1099d4-43ae-4cc2-8ae6-f859d0db4c70)
 
@@ -101,7 +100,7 @@ Ta nastavitev omogoče prikaz nadomeščanj (drugače obarvane ure).
 <br>
 
 #### Prikaz povezav
-Ta nastavitev omogoče prikaz povezav (tekst obarvan z zeleno).
+Ta nastavitev omogoča prikaz povezav (tekst obarvan z zeleno).
 
 ![Prikaz povezav](https://github.com/user-attachments/assets/0e3219ed-d079-4023-b745-1289e6933593)
 
@@ -115,7 +114,7 @@ Ta nastavitev omogoče prikaz povezav (tekst obarvan z zeleno).
 
 #### Prikaz ur v urniku
 
-Ta nastavitev omogoče prikaz ur v urniku.
+Ta nastavitev omogoča prikaz ur v urniku.
 
 ![Prikaz ur v urniku](https://github.com/user-attachments/assets/b75b4363-43f5-4708-bfa1-c2f43eea2830)
 
@@ -173,7 +172,7 @@ S to nastavitvijo lahko spremenite prikazan meni za kosilo.
 
 #### Potegni za posodobitev
 
-Nekatere strani omogočajo uporabo [potega za posodobitev](https://en.wikipedia.org/wiki/Pull-to-refresh), ki omogoča hitro posodabljanje podatkov. Te strani so: [[Urnik|Pregled-strani#urnik]], [[Jedilnik|Pregled-strani#jedilnik]], [[Okrožnice|Pregled-strani#okrožnice]], [[Viri|Pregled-strani#viri]].
+Nekatere strani omogočajo uporabo [potega za posodobitev](https://en.wikipedia.org/wiki/Pull-to-refresh), ki zagotavlja hitro posodabljanje podatkov. Te strani so: [[Urnik|Pregled-strani#urnik]], [[Jedilnik|Pregled-strani#jedilnik]], [[Okrožnice|Pregled-strani#okrožnice]], [[Viri|Pregled-strani#viri]].
 
 > [!Note]
 > Ta funkcija je omogočena samo na mobilnih napravah.
@@ -191,7 +190,7 @@ Ta nastavitev omogoča izbiro barvne teme (sistemska, svetla in temna).
 
 #### Zbiranje tehničnih podatkov
 
-Ta nastavitev ureja zbiranje omejenih tehničnih podatkov namenjena razvijalcem aplikacije.
+Ta nastavitev ureja zbiranje omejenih tehničnih podatkov namenjenih razvijalcem aplikacije.
 
 ![Zbiranje tehničnih podatkov](https://github.com/user-attachments/assets/c6332351-5634-4bb5-a8cf-a8a5bf811b96)
 
