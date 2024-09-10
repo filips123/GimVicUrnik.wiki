@@ -179,6 +179,8 @@ Nekatere strani omogočajo uporabo [potega za posodobitev](https://en.wikipedia.
 
 ![Potegni za posodobitev](https://github.com/user-attachments/assets/6dc44118-f49a-42d2-9376-704828df3359)
 
+<br>
+
 #### Barvna tema
 
 Ta nastavitev omogoča izbiro barvne teme (sistemska, svetla in temna).
@@ -188,6 +190,8 @@ Ta nastavitev omogoča izbiro barvne teme (sistemska, svetla in temna).
 ![Svetla barvna tema](https://github.com/user-attachments/assets/b8642187-abde-4d22-afd5-46f3f3badb17)
 ![Temna barvna tema](https://github.com/user-attachments/assets/fdd2a1b7-ca39-48a9-8e75-8fe321da15e4)
 
+<br>
+
 #### Zbiranje tehničnih podatkov
 
 Ta nastavitev ureja zbiranje omejenih tehničnih podatkov namenjenih razvijalcem aplikacije.
@@ -195,6 +199,8 @@ Ta nastavitev ureja zbiranje omejenih tehničnih podatkov namenjenih razvijalcem
 ![Zbiranje tehničnih podatkov](https://github.com/user-attachments/assets/c6332351-5634-4bb5-a8cf-a8a5bf811b96)
 
 ![Izbira zbiranja tehničnih podatkov](https://github.com/user-attachments/assets/726e3e06-c2b0-4fbd-82f1-9e38890f1b57)
+
+<br>
 
 #### Žeton za spletno učilnico
 
@@ -209,17 +215,23 @@ Ta nastavitev omogoča uporabo žetona za spletno učilnico, ki služi k hitrej�
 
 ![Nastavitev žetona za spletno učilnico](https://github.com/user-attachments/assets/cbd00dbf-da87-4fd2-bbb2-ec502db75e67)
 
+<br>
+
 #### Posodobitev aplikacije
 
 Ta operacija posodobi aplikacijo, če je na voljo nova različica.
 
 ![Posodobitev aplikacije](https://github.com/user-attachments/assets/c8181ecc-94f2-485e-b72e-eb335e49f0d1)
 
+<br>
+
 #### Posodobitev podatkov
 
 Ta operacija posodobi vse podatke v aplikaciji, če so bili spremenjeni.
 
 ![Posodobitev podatkov](https://github.com/user-attachments/assets/31ddf49f-503f-4619-be33-1584e863b394)
+
+<br>
 
 #### O aplikaciji
 
