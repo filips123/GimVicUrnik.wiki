@@ -1,4 +1,4 @@
-## Urnik Gimnazije Vič
+# Urnik Gimnazije Vič
 
 Spletna aplikacija *[Urnik Gimnazije Vič](https://urnik.gimvic.org/)* prikazuje urnik, nadomeščanja, jedilnik ter razpored kosila za dijake in profesorje Gimnazije Vič.
 
@@ -13,11 +13,11 @@ Spletna aplikacija *[Urnik Gimnazije Vič](https://urnik.gimvic.org/)* prikazuje
 ## Pregled strani
 
 - [[Urnik]]
-- [[Jedilnik|Pregled-strani#jedilnik]]
-- [[Okrožnice|Pregled-strani#okrožnice]]
-- [[Viri|Pregled-strani#viri]]
-- [[Naročanje|Pregled-strani#naročanje]]
-- [[Nastavitve|Pregled-strani#nastavitve]]
+- [[Jedilnik]]
+- [[Okrožnice]]
+- [[Viri]]
+- [[Naročanje]]
+- [[Nastavitve]]
 
 ## Uporaba
 

@@ -1,45 +1,12 @@
-## Jedilnik
-Na tej strani je prikazan jedilnik za malico in kosilo ter razporedi kosil za izbrani razred (oziroma razrede). Meni za malico in kosilo lahko izbirate v [[nastavitvah|Pregled-strani#jedilnik-1]].
-
-![Primer jedilnika](https://github.com/user-attachments/assets/87575e6a-e454-4a45-9c67-9d0f4788f594)
-
-> [!Note]
-> Alergeni so objavljeni na oglasni deski v 2. etaži šole in v jedilnici.
-
-## Okrožnice
-Na tej strani so prikazane okrožnice in ostali dokumenti, ki so na voljo v [spletni učilnici](https://ucilnica.gimvic.org/course/view.php?id=118).
-
-![Primer okrožnic](https://github.com/user-attachments/assets/5607c402-e686-4bd3-8068-de9e87761462)
-
-<br>
-
-> [!Tip]
-> Za nekatere okrožnice je mogoč hitri dostop, kjer lahko preberete okrožnico znotraj aplikacije.
-> Za prvo uporabo je potrebno vnesti geslo, ki se nahaja v [spletni učilnici](https://ucilnica.gimvic.org/course/view.php?id=118).
-> Če želite vseeno dostopati do originalnega dokumenta, ki se nahaja v spletni učilnici, pa to lahko naredite s pritiskom na gumb skrajno desno ob okrožnici.
-
-![Primer hitrega dostopa okrožnice](https://github.com/user-attachments/assets/f3e85087-b3f1-4b20-8c57-27c0b4f70c8e)
-
-## Viri
-Na tej strani se nahajajo spustni meniji z nadomeščanji, razporedi kosil in jedilniki, kjer vsak element vodi do originalnega dokumenta iz katerega so bile pridobljene informacije.
-
-![Izgled virov](https://github.com/user-attachments/assets/d0f5707f-f39e-41b3-bbfa-e26249c3615a)
-
-## Naročanje
-Na tej strani je mogoče naročanje na [[Atom/RSS vire|Naročanje na Atom/RSS vire]] in [[koledarje|Naročanje na koledarje]].
-
-![Izgled naročanja](https://github.com/user-attachments/assets/0a3cdb46-5507-4818-863c-2562f0038c90)
-
-## Nastavitve
-Na tej strani se nahajajo nastavitve povezane s celo aplikacijo.
+Na tej strani se nahajajo nastavitve za spletno aplikacijo.
 
 ![Izgled nastavitev](https://github.com/user-attachments/assets/a8db0d93-abe7-4a6e-a462-b121f96acf52)
 
-### Urnik
+## Urnik
 
-#### Nastavitev pogleda
+### Nastavitev pogleda
 
-S to nastavitvijo lahko spremenite pogled prikazan v urniku.
+S to nastavitvijo lahko spremenite pogled, prikazan v urniku.
 
 ![Nastavitev pogleda](https://github.com/user-attachments/assets/7f039b5e-17ef-4120-81b5-93033b24e78e)
 

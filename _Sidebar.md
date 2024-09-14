@@ -1,26 +1,28 @@
-[[Domov|Home]]
+[[Domov|Home]]<br>
+[[Povratne informacije]]
 
 ---
 
-[[Pregled strani]]
-> [[Urnik|Pregled-strani#urnik]]\
-> [[Jedilnik|Pregled-strani#jedilnik]]\
-> [[Okrožnice|Pregled-strani#okrožnice]]\
-> [[Viri|Pregled-strani#viri]]\
-> [[Naročanje|Pregled-strani#naročanje]]\
-> [[Nastavitve|Pregled-strani#nastavitve]]
-
----
+### Namestitev
 
 [[Namestitev aplikacije na Android]]<br>
 [[Namestitev aplikacije na iOS]]
 
 ---
 
-[[Pridobitev Moodle žetona]]<br>
-[[Naročanje na Atom/RSS vire]]<br>
-[[Naročanje na koledarje]]
+### Pregled strani
+
+[[Urnik]]<br>
+[[Jedilnik]]<br>
+[[Okrožnice]]<br>
+[[Viri]]<br>
+[[Naročanje]]<br>
+[[Nastavitve]]
 
 ---
 
-[[Povratne informacije]]
+### Uporaba
+
+[[Pridobitev Moodle žetona]]<br>
+[[Naročanje na Atom/RSS vire]]<br>
+[[Naročanje na koledarje]]
