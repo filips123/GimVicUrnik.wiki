@@ -7,6 +7,7 @@ Z njegovo uporabo se lahko preprosto naročite na koledarje in spremljate dogodk
 ## Dostop do koledarjev
 
 Vsi koledarji so dostopni na [strani za naročanje](https://urnik.gimvic.org/subscribe).
+Koledarji so na voljo le za razrede.
 
 ## Naročanje na koledarje
 
