@@ -27,4 +27,4 @@
 
 [[Pridobitev Moodle žetona]]<br>
 [[Naročanje na Atom/RSS vire]]<br>
-[[Naročanje na koledarje]]
+[[Naročanje na koledarje]]<br>
