@@ -88,7 +88,7 @@ Ta nastavitev omogoča prikaz nadomeščanj (drugače obarvane ure).
     <img alt="Vklopljen prikaz nadomeščanj" src="https://github.com/user-attachments/assets/6d9e2888-454b-45ce-b4fe-cf2a196fd45c">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/ff5df449-7bba-49c2-93e3-7d6ece195480">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/558f4d0f-b857-4293-9b22-b66c1a814005">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e5eaaa8f-bdfd-4d46-a0ef-b71d1f3f2de7">
     <img alt="Izklopljen prikaz nadomeščanj" src="https://github.com/user-attachments/assets/e5eaaa8f-bdfd-4d46-a0ef-b71d1f3f2de7">
   </picture>
@@ -98,39 +98,89 @@ Ta nastavitev omogoča prikaz nadomeščanj (drugače obarvane ure).
 
 Ta nastavitev omogoča prikaz povezav v urniku (tekst obarvan z zeleno).
 
-![Prikaz povezav](https://github.com/user-attachments/assets/0e3219ed-d079-4023-b745-1289e6933593)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/eaf59e24-4007-4b63-af56-79f9a60e7a45">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/c6900ddb-507d-4418-9bd3-c1845dd3c789">
+    <img alt="Prikaz povezav v urniku" src="https://github.com/user-attachments/assets/c6900ddb-507d-4418-9bd3-c1845dd3c789">
+  </picture>
+</p>
 
 > [!Tip]
 > Povezave vas preusmerijo na [[začasni pogled|Nastavitve#nastavitev-pogleda]] razreda/profesorja/učilnice.
 
-![Vklopljen prikaz povezav](https://github.com/user-attachments/assets/e0eae30d-70b7-497b-a90c-ea4a14f87aac)
-![Izklopljen prikaz povezav](https://github.com/user-attachments/assets/1b63cafa-a0c7-4289-91bd-0be02ac8c042)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/0075471b-1546-44c7-9038-39276e494845">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/fd92fdd7-134f-4d80-95ca-dd26a16fc63b">
+    <img alt="Vklopljen prikaz povezav v urniku" src="https://github.com/user-attachments/assets/fd92fdd7-134f-4d80-95ca-dd26a16fc63b">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2b5a9257-0ee2-4dac-aa19-ac017ee41b9c">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/26cc976d-13a9-4105-a232-64407cbdc7bf">
+    <img alt="Izklopljen prikaz povezav v urniku" src="https://github.com/user-attachments/assets/26cc976d-13a9-4105-a232-64407cbdc7bf">
+  </picture>
+</p>
 
 ### Prikaz ur v urniku
 
 Ta nastavitev omogoča prikaz ur v urniku.
 
-![Prikaz ur v urniku](https://github.com/user-attachments/assets/b75b4363-43f5-4708-bfa1-c2f43eea2830)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b950a5eb-0916-4055-96bc-b4ddb3aaa5c8">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/5693b840-1bb2-436d-9ec2-e92a48c1493a">
+    <img alt="Prikaz ur v urniku" src="https://github.com/user-attachments/assets/5693b840-1bb2-436d-9ec2-e92a48c1493a">
+  </picture>
+</p>
 
 > [!Note]
 > Velja le za računalnik in tablico oziroma naprave z večjimi zasloni.
 
-![Vklopljen prikaz ur v urniku](https://github.com/user-attachments/assets/1dcf2a8f-dae6-4241-affb-9c9d0935fa4d)
-![Izklopljen prikaz ur v urniku](https://github.com/user-attachments/assets/543baa31-fa02-46bd-8677-e9d2062b417c)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/5677c644-878c-4771-89c7-6926a27bef2b">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/ec2d5c36-4239-443e-9244-06b14e9cca1a">
+    <img alt="Vklopljen prikaz ur v urniku" src="https://github.com/user-attachments/assets/ec2d5c36-4239-443e-9244-06b14e9cca1a">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/4d859429-e243-4047-ba57-8948f11a1534">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/b78ff5bb-783a-46dc-b64e-176b03639c2c">
+    <img alt="Izklopljen prikaz ur v urniku" src="https://github.com/user-attachments/assets/b78ff5bb-783a-46dc-b64e-176b03639c2c">
+  </picture>
+</p>
 
 ### Oznaka trenutne ure
 
 Ta nastavitev omogoča označbo trenutne ure v urniku (ura označena z lisami).
 
-![Oznaka trenutne ure](https://github.com/user-attachments/assets/2b4b014b-3ee1-4595-a4a5-1ee58e4fc528)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/ed2a5c03-dacd-4316-96e2-0aed2f0f4ddc">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/fe2789cd-cc11-4db9-a08d-5a5149648f7f">
+    <img alt="Oznaka trenutne ure" src="https://github.com/user-attachments/assets/fe2789cd-cc11-4db9-a08d-5a5149648f7f">
+  </picture>
+</p>
 
-![Vklopljena oznaka trenutne ure](https://github.com/user-attachments/assets/66cdbfe8-6fd5-4959-9276-42edc0b32de7)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/4772a95a-e506-41af-b6a5-30e5f069e9ef">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/af58ed15-5cdc-4a08-8fe9-824a8c0398c7">
+    <img alt="Vklopljena oznaka trenutne ure" src="https://github.com/user-attachments/assets/af58ed15-5cdc-4a08-8fe9-824a8c0398c7">
+  </picture>
+</p>
 
 ### Klik za podrobnosti
 
 Ta nastavitev omogoča klik za podrobnosti (okno, ki se prikaže ob pritisku na uro).
 
-![Klik za podrobnosti](https://github.com/user-attachments/assets/40c04e0e-e7bc-446f-82cf-e40df91e897a)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9f1ed88e-e405-49da-88d1-44b35c24757d">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/7ace5dc3-53c9-4e3f-a3ee-f216515b1d74">
+    <img alt="Klik za podrobnosti" src="https://github.com/user-attachments/assets/7ace5dc3-53c9-4e3f-a3ee-f216515b1d74">
+  </picture>
+</p>
 
 > [!Tip]
 > Ob pritisku na uro se odpre okno s podrobnostmi o uri.
@@ -141,7 +191,7 @@ Ta nastavitev omogoča klik za podrobnosti (okno, ki se prikaže ob pritisku na 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/7c4941ab-a27d-4556-926d-43467e4a18f1">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/402e7c71-a46f-4754-9dec-54637b636d09">
-    <img alt="Primer okna za ogled podrobnosti" src="https://github.com/user-attachments/assets/402e7c71-a46f-4754-9dec-54637b636d09">
+    <img alt="Okno za ogled podrobnosti" src="https://github.com/user-attachments/assets/402e7c71-a46f-4754-9dec-54637b636d09">
   </picture>
 </p>
 
