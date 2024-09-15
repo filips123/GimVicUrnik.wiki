@@ -201,17 +201,41 @@ Ta nastavitev omogoča klik za podrobnosti (okno, ki se prikaže ob pritisku na 
 
 S to nastavitvijo lahko spremenite prikazan meni za malico.
 
-![Nastavitev izbire malice](https://github.com/user-attachments/assets/f84e28c7-c93c-47fb-a5f7-292db465dee8)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/677e6bdd-3ed7-4841-b0e2-89511fab7f26">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2246a0e2-4a20-426c-9047-a856d75e4b30">
+    <img alt="Nastavitev izbire malice" src="https://github.com/user-attachments/assets/2246a0e2-4a20-426c-9047-a856d75e4b30">
+  </picture>
+</p>
 
-![Izbira malice](https://github.com/user-attachments/assets/9d6e6375-5f7e-4ea6-9870-2d79f132564f)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/f95a8f7c-8187-4f9e-8115-1c2f5193f0f9">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/009a66bd-9436-482e-9eb9-549640182fbb">
+    <img alt="Izbira malice" src="https://github.com/user-attachments/assets/009a66bd-9436-482e-9eb9-549640182fbb">
+  </picture>
+</p>
 
 ### Izbira kosila
 
 S to nastavitvijo lahko spremenite prikazan meni za kosilo.
 
-![Nastavitev izbire kosila](https://github.com/user-attachments/assets/9e0b81ef-3f9d-4087-9bce-0653f15daf26)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/27abc9cf-e6cd-4db2-82ce-5be7e294485f">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/9b943888-622b-4f3d-a9ac-0e556c730d7a">
+    <img alt="Nastavitev izbire kosila" src="https://github.com/user-attachments/assets/9b943888-622b-4f3d-a9ac-0e556c730d7a">
+  </picture>
+</p>
 
-![Izbira kosila](https://github.com/user-attachments/assets/09e67541-8eed-4595-86b9-c4f5baa7d382)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/8a70d1e1-2edb-41e9-9ede-fe899c3b2e1b">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/feffae49-76cc-4549-a650-d0ec5c6eb01f">
+    <img alt="Izbira kosila" src="https://github.com/user-attachments/assets/feffae49-76cc-4549-a650-d0ec5c6eb01f">
+  </picture>
+</p>
 
 ## Splošno
 
@@ -220,22 +244,36 @@ S to nastavitvijo lahko spremenite prikazan meni za kosilo.
 Nekatere strani omogočajo uporabo [potega za posodobitev](https://en.wikipedia.org/wiki/Pull-to-refresh), ki zagotavlja hitro posodabljanje podatkov.
 Te strani so: [[Urnik]], [[Jedilnik]], [[Okrožnice]], [[Viri]].
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/a647bd69-e2bc-4cd0-8151-958c7aa7bb92">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/d1b97174-e042-4e21-8c8c-eeddf599d5a9">
+    <img alt="Potegni za posodobitve" src="https://github.com/user-attachments/assets/d1b97174-e042-4e21-8c8c-eeddf599d5a9">
+  </picture>
+</p>
+
 > [!Note]
 > Ta funkcija deluje le na napravah z zaslonom na dotik.
 
-![Potegni za posodobitev](https://github.com/user-attachments/assets/6dc44118-f49a-42d2-9376-704828df3359)
+![Prikaz potega za posodobitev](https://github.com/user-attachments/assets/6dc44118-f49a-42d2-9376-704828df3359)
 
 ### Barvna tema
 
 Ta nastavitev omogoča izbiro barvne teme (sistemska, svetla in temna).
 
-![Barvna tema](https://github.com/user-attachments/assets/f5800768-176f-489e-a97b-1897116c6729)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/72e351c9-295c-479e-8748-039494a252cd">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/8d84fa82-9fe7-4fcd-a022-b06cd87d78cd">
+    <img alt="Nastavitev barvne teme" src="https://github.com/user-attachments/assets/8d84fa82-9fe7-4fcd-a022-b06cd87d78cd">
+  </picture>
+</p>
 
 > [!Tip]
 > Če izberete sistemsko barvno temo, se bo aplikacija samodejno prilagajala nastavitvam teme v vaši napravi oziroma brskalniku.
 
-![Svetla barvna tema](https://github.com/user-attachments/assets/b8642187-abde-4d22-afd5-46f3f3badb17)
-![Temna barvna tema](https://github.com/user-attachments/assets/fdd2a1b7-ca39-48a9-8e75-8fe321da15e4)
+![Svetla barvna tema](https://github.com/user-attachments/assets/61ff1008-49c4-46d4-9cd2-cd0f4a857c71)
+![Temna barvna tema](https://github.com/user-attachments/assets/edf69f9f-1f0b-487c-9094-94e351ea2f79)
 
 ### Barva označevanja
 
@@ -243,9 +281,17 @@ Ta nastavitev omogoča izbiro barve, ki je prikazana v zgornji vrstici in se upo
 
 <p>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9a50d120-dcac-4c31-8932-1fef50f0b0d5">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/ece4f2a7-9b87-4109-8ebc-fc33ccefb249">
+    <img alt="Nastavitev barve označevanja" src="https://github.com/user-attachments/assets/ece4f2a7-9b87-4109-8ebc-fc33ccefb249">
+  </picture>
+</p>
+
+<p>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/35eb2322-2f11-42bc-bd3b-e84a6278f8b3">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/1cc3f581-2d00-4fc3-b2aa-d57f60cb3030">
-    <img alt="Primer okna za ogled podrobnosti" src="https://github.com/user-attachments/assets/1cc3f581-2d00-4fc3-b2aa-d57f60cb3030">
+    <img alt="Izbira barve označevanja" src="https://github.com/user-attachments/assets/1cc3f581-2d00-4fc3-b2aa-d57f60cb3030">
   </picture>
 </p>
 
@@ -253,45 +299,93 @@ Ta nastavitev omogoča izbiro barve, ki je prikazana v zgornji vrstici in se upo
 
 Ta nastavitev ureja zbiranje omejenih tehničnih podatkov namenjenih razvijalcem aplikacije.
 
-![Zbiranje tehničnih podatkov](https://github.com/user-attachments/assets/c6332351-5634-4bb5-a8cf-a8a5bf811b96)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/4fe69e8e-2e74-46b4-9c06-6d2a48b75704">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/9dff9177-ada6-4e2f-9a64-38e83aa0e405">
+    <img alt="Nastavitev zbiranja tehničnih podatkov" src="https://github.com/user-attachments/assets/9dff9177-ada6-4e2f-9a64-38e83aa0e405">
+  </picture>
+</p>
 
 > [!Note]
 > Aplikacija s pomočjo storitve [Sentry](https://sentry.io/privacy/) zbira omejene podatke o napravi in uporabi za namene odpravljanja napak ter izboljšanja učinkovitosti.
 > Podatki se ne uporabljajo za identifikacijo uporabnikov, oglaševanje ali druge namene.
 
-![Izbira zbiranja tehničnih podatkov](https://github.com/user-attachments/assets/726e3e06-c2b0-4fbd-82f1-9e38890f1b57)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/0d99023d-343f-4db5-86f7-9feb4ba8cf42">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/06e4db7d-1fe5-4b59-b99b-398cbdd4e2b8">
+    <img alt="Izbira zbiranja tehničnih podatkov" src="https://github.com/user-attachments/assets/06e4db7d-1fe5-4b59-b99b-398cbdd4e2b8">
+  </picture>
+</p>
 
 ### Žeton za spletno učilnico
 
-Ta nastavitev omogoča uporabo žetona za spletno učilnico, ki služi k hitrejšemu dostopu dokumentov, ki se nahajajo v njej.
+Ta nastavitev omogoča uporabo žetona za spletno učilnico, ki omogoča ogled dokumentov iz spletne učilnice brez dodatne prijave.
+Nastavljanje žetona ni obvezno, vendar se boste sicer pred ogledom dokumentov morda morali prijaviti.
 Navodila za nastavitev so opisana v [[dokumentaciji|Pridobitev-Moodle-žetona]].
 
-![Žeton za spletno učilnico](https://github.com/user-attachments/assets/f6edd6cb-03ba-4dbf-9f92-ac6e5e7023c8)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/abb27c03-faf6-4628-b5b1-91112615a799">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/8aa6e68d-07f1-4070-8832-d5b11df8c43b">
+    <img alt="Nastavitev žetona za spletno učilnico" src="https://github.com/user-attachments/assets/8aa6e68d-07f1-4070-8832-d5b11df8c43b1">
+  </picture>
+</p>
 
 > [!Caution]
 > Žetona ne zaupajte nikomur, saj omogoča prijavo v spletno učilnico z vašim računom.
 > Žeton se shrani v shrambo spletne aplikacije in se ne pošilja strežnikom, razen spletni učilnici.
 > Viden bo v vaši zgodovini brskalnika, zato jo primerno zavarujte oziroma skrite. 
 
-![Nastavitev žetona za spletno učilnico](https://github.com/user-attachments/assets/cbd00dbf-da87-4fd2-bbb2-ec502db75e67)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/10222267-1982-433a-85bb-554cd1b6b915">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/d61863c3-1214-48a5-9757-6954196521d5">
+    <img alt="Nastavitev žetona za spletno učilnico" src="https://github.com/user-attachments/assets/d61863c3-1214-48a5-9757-6954196521d5">
+  </picture>
+</p>
 
 ### Posodobitev aplikacije
 
 Ta operacija posodobi aplikacijo, če je na voljo nova različica.
 
-![Posodobitev aplikacije](https://github.com/user-attachments/assets/c8181ecc-94f2-485e-b72e-eb335e49f0d1)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2b1b7bc3-fdba-47f7-8301-9ddbec9c4efe">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/9f1449f8-75a5-4d16-9c17-74774cbee390">
+    <img alt="Posodobi aplikacijo" src="https://github.com/user-attachments/assets/9f1449f8-75a5-4d16-9c17-74774cbee390">
+  </picture>
+</p>
 
 ### Posodobitev podatkov
 
 Ta operacija posodobi vse podatke v aplikaciji.
 
-![Posodobitev podatkov](https://github.com/user-attachments/assets/31ddf49f-503f-4619-be33-1584e863b394)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/aea3a179-f096-46fb-8069-a4a2966bb2b9">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/55431626-1572-4d86-88be-96c0b359397b">
+    <img alt="Posodobi podatke" src="https://github.com/user-attachments/assets/55431626-1572-4d86-88be-96c0b359397b">
+  </picture>
+</p>
 
 ### O aplikaciji
 
 To okno prikazuje splošne podatke o aplikaciji z dostopom do [[dokumentacije|Home]].
 
-![O aplikaciji](https://github.com/user-attachments/assets/c2f33a8e-65fc-413f-8e01-1c63f635ac45)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9af92fe4-ea42-436d-b7cd-f566cd340a20">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/1e56d311-1021-4c8e-9378-1054c1cb535c">
+    <img alt="O aplikaciji" src="https://github.com/user-attachments/assets/1e56d311-1021-4c8e-9378-1054c1cb535c">
+  </picture>
+</p>
 
-![Okno O aplikaciji](https://github.com/user-attachments/assets/7a0fea7f-bccc-46e3-bcd8-360b674d117a)
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/c053227e-72c1-4991-9ecf-355ffb3af0da">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/32823c82-9ff0-40d4-919c-df5fc7bf4d37">
+    <img alt="Okno o aplikaciji" src="https://github.com/user-attachments/assets/32823c82-9ff0-40d4-919c-df5fc7bf4d37">
+  </picture>
+</p>
