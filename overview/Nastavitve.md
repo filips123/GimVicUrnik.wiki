@@ -255,7 +255,13 @@ Te strani so: [[Urnik]], [[Jedilnik]], [[Okrožnice]], [[Viri]].
 > [!Note]
 > Ta funkcija deluje le na napravah z zaslonom na dotik.
 
-![Prikaz potega za posodobitev](https://github.com/user-attachments/assets/6dc44118-f49a-42d2-9376-704828df3359)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/256a5b1a-a39d-4895-a791-3447106272ca">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/5b1527ff-9b60-4cf6-8371-255d4d59236f">
+    <img alt="Prikaz potega za posodobitev" src="https://github.com/user-attachments/assets/5b1527ff-9b60-4cf6-8371-255d4d59236f">
+  </picture>
+</p>
 
 ### Barvna tema
 
