@@ -73,10 +73,26 @@ Izbiro pogleda je mogoče izvršiti na dva načina: "Poglej" in "Shrani".
 
 Ta nastavitev omogoča prikaz nadomeščanj (drugače obarvane ure).
 
-![Prikaz nadomeščanj](https://github.com/user-attachments/assets/3e1099d4-43ae-4cc2-8ae6-f859d0db4c70)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9e6e4dff-8450-498e-b519-2a45008900bb">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/4f4f7009-d708-4090-a320-7ee5bea32fdf">
+    <img alt="Prikaz nadomeščanj" src="https://github.com/user-attachments/assets/4f4f7009-d708-4090-a320-7ee5bea32fdf">
+  </picture>
+</p>
 
-![Vklopljen prikaz nadomeščanj](https://github.com/user-attachments/assets/d0dcc8a2-a24b-4c58-985e-acbb4d00c38d)
-![Izklopljen prikaz nadomeščanj](https://github.com/user-attachments/assets/e0eae30d-70b7-497b-a90c-ea4a14f87aac)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/ce903362-bd48-40ef-a62d-1f9214154090">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/6d9e2888-454b-45ce-b4fe-cf2a196fd45c">
+    <img alt="Vklopljen prikaz nadomeščanj" src="https://github.com/user-attachments/assets/6d9e2888-454b-45ce-b4fe-cf2a196fd45c">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/ff5df449-7bba-49c2-93e3-7d6ece195480">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e5eaaa8f-bdfd-4d46-a0ef-b71d1f3f2de7">
+    <img alt="Izklopljen prikaz nadomeščanj" src="https://github.com/user-attachments/assets/e5eaaa8f-bdfd-4d46-a0ef-b71d1f3f2de7">
+  </picture>
+</p>
 
 ### Prikaz povezav v urniku
 
@@ -121,7 +137,13 @@ Ta nastavitev omogoča klik za podrobnosti (okno, ki se prikaže ob pritisku na 
 > V oknu sta zapisana tudi datum in čas poteka ure.
 > Če ura vsebuje nadomeščanja, so ta prikazana bolj podrobno.
 
-![Okno za ogled podrobnosti](https://github.com/user-attachments/assets/c4a22e60-67e7-4a77-8653-f0aa01e44250)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/7c4941ab-a27d-4556-926d-43467e4a18f1">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/402e7c71-a46f-4754-9dec-54637b636d09">
+    <img alt="Primer okna za ogled podrobnosti" src="https://github.com/user-attachments/assets/402e7c71-a46f-4754-9dec-54637b636d09">
+  </picture>
+</p>
 
 ## Jedilnik
 
