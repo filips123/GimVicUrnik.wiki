@@ -1,6 +1,12 @@
 Na tej strani se nahajajo nastavitve za spletno aplikacijo.
 
-![Izgled nastavitev](https://github.com/user-attachments/assets/a8db0d93-abe7-4a6e-a462-b121f96acf52)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b5c1c190-d7f7-4a81-957b-98dc87e7bad5">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e45dd433-1f7f-4ba1-9428-3e0bab376e2a">
+    <img alt="Izgled nastavitev" src="https://github.com/user-attachments/assets/e45dd433-1f7f-4ba1-9428-3e0bab376e2a">
+  </picture>
+</p>
 
 ## Urnik
 
@@ -8,7 +14,13 @@ Na tej strani se nahajajo nastavitve za spletno aplikacijo.
 
 S to nastavitvijo lahko spremenite pogled, prikazan v urniku.
 
-![Nastavitev pogleda](https://github.com/user-attachments/assets/7f039b5e-17ef-4120-81b5-93033b24e78e)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/82df7d7f-b782-4ea1-a11d-d2d4d7e05d0d">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2d524f17-badd-48bc-92e0-75b08771a729">
+    <img alt="Nastavitev pogleda" src="https://github.com/user-attachments/assets/2d524f17-badd-48bc-92e0-75b08771a729">
+  </picture>
+</p>
 
 Obstajajo trije pogledi, znotraj katerih je možna izbira **večih** razredov/profesorjev/učilnic.
 
@@ -129,7 +141,15 @@ Ta nastavitev omogoča izbiro barvne teme (sistemska, svetla in temna).
 
 ### Barva označevanja
 
-*TODO: Dokumentacija je v pripravi.*
+Ta nastavitev omogoča izbiro barve, ki je prikazana v zgornji vrstici in se uporablja za barvanje povezav, gumbov in stikal.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/35eb2322-2f11-42bc-bd3b-e84a6278f8b3">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/1cc3f581-2d00-4fc3-b2aa-d57f60cb3030">
+    <img alt="Primer okna za ogled podrobnosti" src="https://github.com/user-attachments/assets/1cc3f581-2d00-4fc3-b2aa-d57f60cb3030">
+  </picture>
+</p>
 
 ### Zbiranje tehničnih podatkov
 
