@@ -10,36 +10,29 @@ S to nastavitvijo lahko spremenite pogled, prikazan v urniku.
 
 ![Nastavitev pogleda](https://github.com/user-attachments/assets/7f039b5e-17ef-4120-81b5-93033b24e78e)
 
-<br>
-
-Obstajajo 3 pogledi znotraj katerega je možna izbira **večih** razredov/profesorjev/učilnic.
+Obstajajo trije pogledi, znotraj katerih je možna izbira **večih** razredov/profesorjev/učilnic.
 
 ![Izbira pogleda](https://github.com/user-attachments/assets/452c731a-d295-4cfb-bfe4-d5831b55f920)
 
-<br>
-
 > [!Note]
-> V pogledu učilnice je možna izbira "proste učilnice", kjer so prikazani le nazivi prostih učilnic (z razliko od ostalih učilnic, kjer je prisoten še razred in profesor).
+> V pogledu učilnice je možna izbira "Proste učilnice", kjer so prikazane le proste učilnice (z razliko od ostalih učilnic, kjer sta prikazana še razred in profesor).
 
 ![Izbira razreda](https://github.com/user-attachments/assets/f23be277-4745-409a-b5af-d75e4f942b40)
 ![Izbira profesorja](https://github.com/user-attachments/assets/d23eae97-af88-4b44-b94b-698ccecf2fe2)
 ![Izbira učilnice](https://github.com/user-attachments/assets/08f47eb9-7abf-48d4-8deb-0240ad0bf283)
 
-<br>
-
-Izbiro pogleda je mogoče izvršiti na dva načina: `Poglej` in `Shrani`.
+Izbiro pogleda je mogoče izvršiti na dva načina: "Poglej" in "Shrani".
 
 ![Izvršitev pogleda](https://github.com/user-attachments/assets/6ff7773e-75d7-452a-851d-68f8761dc42f)
 
-`Shrani` si v nastavitvah zapomni izbran razred/profesor/učilnica. \
-`Poglej` si začasno zapomni izbiro in vas samodejno preusmeri na izbran razred/profesor/učilnica.
+"Shrani" v nastavitvah shrani izbran razred/profesor/učilnica.\
+"Poglej" si začasno zapomni izbiro in vas samodejno preusmeri na izbran razred/profesor/učilnica.
 
 > [!Important]
-> Način `Poglej` se bo ponastavil, ko ponovno pritisnete na povezavo do urnika ali ko vstopite nazaj v aplikacijo, potem ko jo zaprete.
+> Način "Poglej" se bo ponastavil, ko ponovno pritisnete na povezavo do urnika ali ko vstopite nazaj v aplikacijo, potem ko jo zaprete.
 
-<br>
+### Prikaz nadomeščanj
 
-#### Prikaz nadomeščanj
 Ta nastavitev omogoča prikaz nadomeščanj (drugače obarvane ure).
 
 ![Prikaz nadomeščanj](https://github.com/user-attachments/assets/3e1099d4-43ae-4cc2-8ae6-f859d0db4c70)
@@ -47,22 +40,19 @@ Ta nastavitev omogoča prikaz nadomeščanj (drugače obarvane ure).
 ![Vklopljen prikaz nadomeščanj](https://github.com/user-attachments/assets/d0dcc8a2-a24b-4c58-985e-acbb4d00c38d)
 ![Izklopljen prikaz nadomeščanj](https://github.com/user-attachments/assets/e0eae30d-70b7-497b-a90c-ea4a14f87aac)
 
-<br>
+### Prikaz povezav v urniku
 
-#### Prikaz povezav
-Ta nastavitev omogoča prikaz povezav (tekst obarvan z zeleno).
+Ta nastavitev omogoča prikaz povezav v urniku (tekst obarvan z zeleno).
 
 ![Prikaz povezav](https://github.com/user-attachments/assets/0e3219ed-d079-4023-b745-1289e6933593)
 
 > [!Tip]
-> Povezave vas preusmerijo na [[začasni pogled|Pregled-strani#nastavitev-pogleda]] razreda/profesorja/učilnice.
+> Povezave vas preusmerijo na [[začasni pogled|Nastavitve#nastavitev-pogleda]] razreda/profesorja/učilnice.
 
 ![Vklopljen prikaz povezav](https://github.com/user-attachments/assets/e0eae30d-70b7-497b-a90c-ea4a14f87aac)
 ![Izklopljen prikaz povezav](https://github.com/user-attachments/assets/1b63cafa-a0c7-4289-91bd-0be02ac8c042)
 
-<br>
-
-#### Prikaz ur v urniku
+### Prikaz ur v urniku
 
 Ta nastavitev omogoča prikaz ur v urniku.
 
@@ -74,9 +64,7 @@ Ta nastavitev omogoča prikaz ur v urniku.
 ![Vklopljen prikaz ur v urniku](https://github.com/user-attachments/assets/1dcf2a8f-dae6-4241-affb-9c9d0935fa4d)
 ![Izklopljen prikaz ur v urniku](https://github.com/user-attachments/assets/543baa31-fa02-46bd-8677-e9d2062b417c)
 
-<br>
-
-#### Oznaka trenutne ure
+### Oznaka trenutne ure
 
 Ta nastavitev omogoča označbo trenutne ure v urniku (ura označena z lisami).
 
@@ -84,23 +72,22 @@ Ta nastavitev omogoča označbo trenutne ure v urniku (ura označena z lisami).
 
 ![Vklopljena oznaka trenutne ure](https://github.com/user-attachments/assets/66cdbfe8-6fd5-4959-9276-42edc0b32de7)
 
-<br>
-
-#### Klik za podrobnosti
+### Klik za podrobnosti
 
 Ta nastavitev omogoča klik za podrobnosti (okno, ki se prikaže ob pritisku na uro).
 
 ![Klik za podrobnosti](https://github.com/user-attachments/assets/40c04e0e-e7bc-446f-82cf-e40df91e897a)
 
 > [!Tip]
-> V primeru, če poteka pouk po urniku, je v okno zapisan datum in čas poteka ure.
+> Ob pritisku na uro se odpre okno s podrobnostmi o uri.
+> V oknu sta zapisana tudi datum in čas poteka ure.
 > Če ura vsebuje nadomeščanja, so ta prikazana bolj podrobno.
 
 ![Okno za ogled podrobnosti](https://github.com/user-attachments/assets/c4a22e60-67e7-4a77-8653-f0aa01e44250)
 
-### Jedilnik
+## Jedilnik
 
-#### Izbira malice
+### Izbira malice
 
 S to nastavitvijo lahko spremenite prikazan meni za malico.
 
@@ -108,53 +95,58 @@ S to nastavitvijo lahko spremenite prikazan meni za malico.
 
 ![Izbira malice](https://github.com/user-attachments/assets/9d6e6375-5f7e-4ea6-9870-2d79f132564f)
 
-<br>
-
-#### Izbira kosila
+### Izbira kosila
 
 S to nastavitvijo lahko spremenite prikazan meni za kosilo.
 
 ![Nastavitev izbire kosila](https://github.com/user-attachments/assets/9e0b81ef-3f9d-4087-9bce-0653f15daf26)
 
-![image](https://github.com/user-attachments/assets/09e67541-8eed-4595-86b9-c4f5baa7d382)
+![Izbira kosila](https://github.com/user-attachments/assets/09e67541-8eed-4595-86b9-c4f5baa7d382)
 
-### Splošno
+## Splošno
 
-#### Potegni za posodobitev
+### Potegni za posodobitev
 
-Nekatere strani omogočajo uporabo [potega za posodobitev](https://en.wikipedia.org/wiki/Pull-to-refresh), ki zagotavlja hitro posodabljanje podatkov. Te strani so: [[Urnik|Pregled-strani#urnik]], [[Jedilnik|Pregled-strani#jedilnik]], [[Okrožnice|Pregled-strani#okrožnice]], [[Viri|Pregled-strani#viri]].
+Nekatere strani omogočajo uporabo [potega za posodobitev](https://en.wikipedia.org/wiki/Pull-to-refresh), ki zagotavlja hitro posodabljanje podatkov.
+Te strani so: [[Urnik]], [[Jedilnik]], [[Okrožnice]], [[Viri]].
 
 > [!Note]
-> Ta funkcija je omogočena samo na mobilnih napravah.
+> Ta funkcija deluje le na napravah z zaslonom na dotik.
 
 ![Potegni za posodobitev](https://github.com/user-attachments/assets/6dc44118-f49a-42d2-9376-704828df3359)
 
-<br>
-
-#### Barvna tema
+### Barvna tema
 
 Ta nastavitev omogoča izbiro barvne teme (sistemska, svetla in temna).
 
 ![Barvna tema](https://github.com/user-attachments/assets/f5800768-176f-489e-a97b-1897116c6729)
 
+> [!Tip]
+> Če izberete sistemsko barvno temo, se bo aplikacija samodejno prilagajala nastavitvam teme v vaši napravi oziroma brskalniku.
+
 ![Svetla barvna tema](https://github.com/user-attachments/assets/b8642187-abde-4d22-afd5-46f3f3badb17)
 ![Temna barvna tema](https://github.com/user-attachments/assets/fdd2a1b7-ca39-48a9-8e75-8fe321da15e4)
 
-<br>
+### Barva označevanja
 
-#### Zbiranje tehničnih podatkov
+*TODO: Dokumentacija je v pripravi.*
+
+### Zbiranje tehničnih podatkov
 
 Ta nastavitev ureja zbiranje omejenih tehničnih podatkov namenjenih razvijalcem aplikacije.
 
 ![Zbiranje tehničnih podatkov](https://github.com/user-attachments/assets/c6332351-5634-4bb5-a8cf-a8a5bf811b96)
 
+> [!Note]
+> Aplikacija s pomočjo storitve [Sentry](https://sentry.io/privacy/) zbira omejene podatke o napravi in uporabi za namene odpravljanja napak ter izboljšanja učinkovitosti.
+> Podatki se ne uporabljajo za identifikacijo uporabnikov, oglaševanje ali druge namene.
+
 ![Izbira zbiranja tehničnih podatkov](https://github.com/user-attachments/assets/726e3e06-c2b0-4fbd-82f1-9e38890f1b57)
 
-<br>
+### Žeton za spletno učilnico
 
-#### Žeton za spletno učilnico
-
-Ta nastavitev omogoča uporabo žetona za spletno učilnico, ki služi k hitrejšemu dostopu dokumentov, ki se nahajajo v njej. Navodila za nastavitev so opisana v [[dokumentaciji|Pridobitev-Moodle-žetona]].
+Ta nastavitev omogoča uporabo žetona za spletno učilnico, ki služi k hitrejšemu dostopu dokumentov, ki se nahajajo v njej.
+Navodila za nastavitev so opisana v [[dokumentaciji|Pridobitev-Moodle-žetona]].
 
 ![Žeton za spletno učilnico](https://github.com/user-attachments/assets/f6edd6cb-03ba-4dbf-9f92-ac6e5e7023c8)
 
@@ -165,25 +157,19 @@ Ta nastavitev omogoča uporabo žetona za spletno učilnico, ki služi k hitrej�
 
 ![Nastavitev žetona za spletno učilnico](https://github.com/user-attachments/assets/cbd00dbf-da87-4fd2-bbb2-ec502db75e67)
 
-<br>
-
-#### Posodobitev aplikacije
+### Posodobitev aplikacije
 
 Ta operacija posodobi aplikacijo, če je na voljo nova različica.
 
 ![Posodobitev aplikacije](https://github.com/user-attachments/assets/c8181ecc-94f2-485e-b72e-eb335e49f0d1)
 
-<br>
+### Posodobitev podatkov
 
-#### Posodobitev podatkov
-
-Ta operacija posodobi vse podatke v aplikaciji, če so bili spremenjeni.
+Ta operacija posodobi vse podatke v aplikaciji.
 
 ![Posodobitev podatkov](https://github.com/user-attachments/assets/31ddf49f-503f-4619-be33-1584e863b394)
 
-<br>
-
-#### O aplikaciji
+### O aplikaciji
 
 To okno prikazuje splošne podatke o aplikaciji z dostopom do [[dokumentacije|Home]].
 
