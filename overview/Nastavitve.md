@@ -16,26 +16,52 @@ S to nastavitvijo lahko spremenite pogled, prikazan v urniku.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/82df7d7f-b782-4ea1-a11d-d2d4d7e05d0d">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2d524f17-badd-48bc-92e0-75b08771a729">
-    <img alt="Nastavitev pogleda" src="https://github.com/user-attachments/assets/2d524f17-badd-48bc-92e0-75b08771a729">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/bd6c3c29-9058-4c5a-8f9d-6582cde0502d">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/39be4069-61ae-4f8d-96e5-dbf958809591">
+    <img alt="Nastavitev pogleda" src="https://github.com/user-attachments/assets/39be4069-61ae-4f8d-96e5-dbf958809591">
   </picture>
 </p>
 
 Obstajajo trije pogledi, znotraj katerih je možna izbira **večih** razredov/profesorjev/učilnic.
 
-![Izbira pogleda](https://github.com/user-attachments/assets/452c731a-d295-4cfb-bfe4-d5831b55f920)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/743edbd1-9262-46d5-b2da-6ead0c2b4778">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/9ee19df2-de37-4740-b586-47e75a3c3cd8">
+    <img alt="Izbira pogleda" src="https://github.com/user-attachments/assets/9ee19df2-de37-4740-b586-47e75a3c3cd8">
+  </picture>
+</p>
 
 > [!Note]
 > V pogledu učilnice je možna izbira "Proste učilnice", kjer so prikazane le proste učilnice (z razliko od ostalih učilnic, kjer sta prikazana še razred in profesor).
 
-![Izbira razreda](https://github.com/user-attachments/assets/f23be277-4745-409a-b5af-d75e4f942b40)
-![Izbira profesorja](https://github.com/user-attachments/assets/d23eae97-af88-4b44-b94b-698ccecf2fe2)
-![Izbira učilnice](https://github.com/user-attachments/assets/08f47eb9-7abf-48d4-8deb-0240ad0bf283)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/36598d77-df1c-4bff-8a34-5a33ea959b81">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/3f4b9cec-e3c7-44b6-8ff1-4e0692511669">
+    <img alt="Izbira razreda" src="https://github.com/user-attachments/assets/3f4b9cec-e3c7-44b6-8ff1-4e0692511669">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/31beb8ce-c3e7-4c72-95b2-6639ee993574">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/f3a308dd-62fa-4fb7-bfa8-8fb46902c1ed">
+    <img alt="Izbira profesorja" src="https://github.com/user-attachments/assets/f3a308dd-62fa-4fb7-bfa8-8fb46902c1ed">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/e5f83400-bf86-4182-afd8-a9a35129b81f">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/0b1411e8-8106-48a4-9ec9-3175f3118ddf">
+    <img alt="Izbira učilnice" src="https://github.com/user-attachments/assets/0b1411e8-8106-48a4-9ec9-3175f3118ddf">
+  </picture>
+</p>
 
 Izbiro pogleda je mogoče izvršiti na dva načina: "Poglej" in "Shrani".
 
-![Izvršitev pogleda](https://github.com/user-attachments/assets/6ff7773e-75d7-452a-851d-68f8761dc42f)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/8c6b64fa-ed68-4520-bd28-f8c8abd5c972">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/ab715e19-5e55-41a2-bfc0-f0d03e93170c">
+    <img alt="Izvršitev pogleda" src="https://github.com/user-attachments/assets/ab715e19-5e55-41a2-bfc0-f0d03e93170c">
+  </picture>
+</p>
 
 "Shrani" v nastavitvah shrani izbran razred/profesor/učilnica.\
 "Poglej" si začasno zapomni izbiro in vas samodejno preusmeri na izbran razred/profesor/učilnica.
