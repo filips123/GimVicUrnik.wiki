@@ -45,4 +45,4 @@ V kolikor uporabniško ime ali geslo vsebuje šumnike (ali katerekoli [druge zna
 
 <br>
 
-6.&nbsp;Kliknite **V redu** in vaš žeton bo shranjen. 
+6.&nbsp;Kliknite "V redu" in vaš žeton bo shranjen. 
